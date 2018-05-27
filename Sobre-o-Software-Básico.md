@@ -4,3 +4,4 @@ A classe Compass tem como função operar os dados enviados pela bússola para q
 A classe Control irá operar o funcionamento do carro com base nas informações fornecidas pelas outras classes. Ela será responsável por converter os dados em ações feitas pelo carro independente da interação humana.
 E a classe Position tem como finalidade lidar com o GPS, coletando e organizando as coordenadas recebidas através do módulo, e as enviado para a classe Compass e Control, para que cada uma trate dos dados de maneira específica.
 Para visualizar como essas classes trabalharão observe a fluxograma 1.
+Observando a classe Compass, foi notado um erro, pois o graus calculado pela bússola magnética e o valor da posição atual. Então foi inserido a variável graus0 para solucionar o problema, e o código foi reestruturado para comportar a nova variável.
